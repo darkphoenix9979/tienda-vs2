@@ -1,0 +1,54 @@
+/* ==========================
+   ⌨️ NAVEGACIÓN POR TECLADO
+   ========================== */
+
+/* Solo mostrar foco cuando se usa teclado */
+.keyboard-nav button:focus,
+.keyboard-nav .card:focus,
+.keyboard-nav [tabindex="0"]:focus,
+.keyboard-nav .nav-links span:focus,
+.keyboard-nav .cart-icon:focus {
+    outline: 3px solid #ff6a00 !important;
+    outline-offset: 2px !important;
+    box-shadow: 0 0 15px rgba(255, 106, 0, 0.5);
+}
+
+/* Sin foco cuando se usa ratón */
+body:not(.keyboard-nav) button:focus,
+body:not(.keyboard-nav) .card:focus,
+body:not(.keyboard-nav) [tabindex="0"]:focus {
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+/* Tarjetas navegables */
+.card {
+    cursor: pointer;
+}
+
+.card:focus {
+    transform: scale(1.05);
+    z-index: 10;
+}
+
+/* Navbar */
+.nav-links span {
+    cursor: pointer;
+    padding: 5px 10px;
+}
+
+.nav-links span:focus {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 4px;
+}
+
+/* Carrito */
+.cart-icon {
+    cursor: pointer;
+    padding: 5px;
+    border-radius: 4px;
+}
+
+.cart-icon:focus {
+    background: rgba(255, 255, 255, 0.1);
+}

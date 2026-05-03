@@ -1,0 +1,65 @@
+[
+{
+"question":"crear cuenta",
+"answer":"Para crear una cuenta ve al botón de registro y completa el formulario."
+},
+{
+"question":"iniciar sesion",
+"answer":"Ingresa tu correo y contraseña en la página de login."
+},
+{
+"question":"recuperar contraseña",
+"answer":"Puedes recuperar tu contraseña desde la opción 'Olvidé mi contraseña'."
+},
+{
+"question":"comprar producto",
+"answer":"Selecciona un producto y agrégalo al carrito."
+},
+{
+"question":"carrito",
+"answer":"Puedes ver tu carrito en el icono 🛒 en la parte superior."
+},
+{
+"question":"metodos de pago",
+"answer":"Aceptamos tarjeta de crédito, PayPal y transferencia."
+},
+{
+"question":"envios",
+"answer":"Los envíos tardan entre 3 y 5 días hábiles."
+},
+{
+"question":"costo envio",
+"answer":"El costo de envío depende de tu ubicación."
+},
+{
+"question":"seguimiento pedido",
+"answer":"Después de comprar recibirás un número de seguimiento."
+},
+{
+"question":"soporte",
+"answer":"Puedes contactar soporte desde la sección de ayuda."
+},
+{
+"question":"contacto",
+"answer":"Puedes contactarnos via WhatsApp al +52 123 456 7890."
+},
+{
+"question":"horario de atención",
+"answer":"Nuestro horario de atención es de lunes a domingo las 24 horas."
+},
+{
+"question":"devoluciones",
+"answer":"Aceptamos devoluciones dentro de los 30 días posteriores a la compra."
+},
+{
+"question":"garantía",
+"answer":"Ofrecemos garantía de 1 mes en todos nuestros productos."
+},
+{"question":"descuentos",
+"answer":"Ofrecemos descuentos especiales durante eventos y promociones."
+},
+{
+"question":"Donde nos encontramos",
+"answer":"Nos encontramos en Eje Central Lázaro Cárdenas 9, Colonia Centro, Centro, Cuauhtémoc, 06050 Ciudad de México, CDMX, México."
+}
+]
